@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2=".35" y2="1">
+      <stop stop-color="#393846"/><stop offset=".56" stop-color="#211f2c"/><stop offset="1" stop-color="#141420"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".22" y2="1">
+      <stop stop-color="#656571"/><stop offset=".52" stop-color="#282637"/><stop offset="1" stop-color="#0a0911"/>
+    </linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2=".8" y2=".8">
+      <stop stop-color="#f4f0ff"/><stop offset="1" stop-color="#cab6ff"/>
+    </linearGradient>
+    <linearGradient id="b" x1=".1" x2=".9" y2=".55">
+      <stop stop-color="#cab7ff"/><stop offset="1" stop-color="#977cf8"/>
+    </linearGradient>
+    <linearGradient id="c" x1=".05" x2=".95" y2=".6">
+      <stop stop-color="#a58afb"/><stop offset="1" stop-color="#6845d6"/>
+    </linearGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect x="105" y="123" width="814" height="812" rx="185" fill="#060411" opacity=".3" filter="url(#shadow)"/>
+  <rect x="100" y="100" width="824" height="824" rx="187" fill="url(#body)" stroke="url(#rim)" stroke-width="6"/>
+  <path d="M236 590 483 717Q512 731 541 717L788 590V653Q788 672 768 682L539 800Q512 814 485 800L256 682Q236 672 236 653Z"
+    fill="url(#c)"/>
+  <path d="M236 448 483 575Q512 589 541 575L788 448V511Q788 530 768 540L539 658Q512 672 485 658L256 540Q236 530 236 511Z"
+    fill="url(#b)"/>
+  <path d="M257 336 486 218Q512 204 538 218L767 336C795 351 795 381 767 396L538 514Q512 528 486 514L257 396C229 381 229 351 257 336Z"
+    fill="url(#a)" stroke="#f6f0ff" stroke-width="3"/>
+</svg>

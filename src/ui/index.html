@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>T3 Browser</title>
+    <link rel="stylesheet" href="./ui.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <section id="startup" aria-live="polite">
+      <img src="./icon.png" alt="" width="72" height="72" />
+      <h2>Opening T3 Browser…</h2>
+      <div class="startup-retry">
+        <p>The browser controls didn’t load. Reloading keeps your saved tabs and feedback.</p>
+        <a href="./index.html">Reload interface</a>
+      </div>
+    </section>
+    <script src="./ui.js"></script>
+  </body>
+</html>

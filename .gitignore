@@ -1,0 +1,28 @@
+node_modules/
+dist/
+release/
+.artifacts/
+*.log
+.DS_Store
+.env
+.env.*
+
+# Local credentials and signing material
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local app data, recovery copies and browser captures
+.t3/
+.t3-browser/
+workspace.json*
+feedback.json*
+Partitions/
+Local Storage/
+Session Storage/
+IndexedDB/
+Cookies*
+*.har
+*.netlog
