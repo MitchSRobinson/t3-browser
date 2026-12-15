@@ -4,6 +4,7 @@
   "version": "0.1.4",
   "description": "A standalone development browser for T3 Code environments and threads.",
   "private": true,
+  "license": "MIT",
   "packageManager": "pnpm@12.16.1",
   "type": "module",
   "main": "dist/main.cjs",

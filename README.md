@@ -56,3 +56,7 @@ The main process owns T3 sessions, tab reconciliation, native views, and deliver
 | `pnpm run package && pnpm run test:package` | Local packaged app, isolated T3 terminal, agent ownership marker, external server assignment, queued screenshot message, and stop detection |
 
 The desktop tests need a graphical session. The T3 integration tests require the `t3` CLI. They create temporary server homes and profiles, hold test turns without releasing them to a provider, and remove their fixtures afterward. The packaged test uses a disposable T3 terminal to start its HTTP fixture. The remote tests run on loopback and require no live tailnet. The HTTPS test uses `openssl` to generate a temporary certificate trusted only by the test process.
+
+## License
+
+T3 Browser is licensed under the [MIT License](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for T3 Code attribution.

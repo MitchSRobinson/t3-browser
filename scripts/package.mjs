@@ -9,7 +9,7 @@ import sharp from "sharp";
 
 const mac = process.platform === "darwin";
 const pkg = JSON.parse(await readFile("package.json", "utf8"));
-const { name, version, productName, description, main } = pkg;
+const { name, version, productName, description, main, license } = pkg;
 const staging = await mkdtemp(join(tmpdir(), "t3-browser-package-"));
 try {
   // Only bundle the compiled entry points. No development tree, test fixture,
@@ -18,8 +18,9 @@ try {
   await mkdir(dir);
   await writeFile(
     join(dir, "package.json"),
-    JSON.stringify({ name, version, productName, description, main }),
+    JSON.stringify({ name, version, productName, description, main, license }),
   );
+  await cp("LICENSE", join(dir, "LICENSE"));
   await cp("dist", join(dir, "dist"), { recursive: true });
   const require = createRequire(import.meta.url);
   const reactDom = createRequire(require.resolve("react-dom"));
